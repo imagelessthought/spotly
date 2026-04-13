@@ -87,11 +87,11 @@
     "ldap-authentication": "^3.2.4",
     "ldapjs": "^3.0.7",
     "marked": "^15.0.6",
-    "next": "^15.3.5",
-    "next-auth": "^4.24.8",
+    "next": "^15.5.15",
+    "next-auth": "^4.24.13",
     "node-cron": "^3.0.3",
     "node-fetch": "^3.3.2",
-    "nodemailer": "^6.9.16",
+    "nodemailer": "^8.0.5",
     "react": "^18",
     "react-aria": "^3.35.1",
     "react-dom": "^18",
@@ -105,7 +105,7 @@
   },
   "devDependencies": {
     "eslint": "^8.57.1",
-    "eslint-config-next": "^14.2.15",
+    "eslint-config-next": "^16.2.3",
     "postcss": "^8.5.6",
     "prisma": "^5.20.0",
     "tailwindcss": "^3.4.1"
